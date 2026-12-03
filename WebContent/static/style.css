@@ -1,0 +1,120 @@
+/* 校园二手交易平台后台 - 公共样式 */
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    font-family: "Microsoft YaHei", "PingFang SC", Arial, sans-serif;
+    background: #f2f4f7;
+    color: #23272f;
+}
+a { color: #1a6ee0; text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.nav {
+    height: 58px;
+    background: #1f2d3d;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    padding: 0 28px;
+    gap: 26px;
+}
+.nav .brand { font-size: 18px; font-weight: bold; letter-spacing: .5px; }
+.nav .brand span { color: #7fb2ff; font-size: 13px; font-weight: normal; margin-left: 8px; }
+.nav .menu a { color: #d7e1ec; font-size: 15px; margin-right: 22px; }
+.nav .menu a.on { color: #fff; border-bottom: 2px solid #4d8ff0; padding-bottom: 4px; }
+.nav .user { margin-left: auto; font-size: 14px; color: #d7e1ec; }
+.nav .user b { color: #fff; }
+
+.wrap { padding: 24px 28px; }
+.card {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(16, 24, 40, .08);
+    padding: 20px 24px;
+    margin-bottom: 20px;
+}
+.card h2 { font-size: 19px; margin: 0 0 4px; }
+.card .sub { color: #79808c; font-size: 13px; margin-bottom: 16px; }
+
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+table th {
+    background: #f7f9fc;
+    color: #4a5260;
+    font-weight: 600;
+    text-align: left;
+    padding: 10px 12px;
+    border-bottom: 1px solid #e6eaf0;
+}
+table td { padding: 10px 12px; border-bottom: 1px solid #eff2f6; }
+table tr:hover td { background: #fafcff; }
+.price { color: #e34d3c; font-weight: bold; }
+
+.tag { display: inline-block; padding: 2px 9px; border-radius: 10px; font-size: 12px; }
+.tag.wait { background: #fff4e5; color: #b8791b; }
+.tag.pass { background: #e8f6ec; color: #1f7a3d; }
+.tag.reject { background: #fdeaea; color: #b13636; }
+.tag.off { background: #eff1f5; color: #6b7280; }
+
+.btn {
+    display: inline-block;
+    padding: 5px 12px;
+    border: 1px solid #d6dce5;
+    border-radius: 4px;
+    background: #fff;
+    color: #2c3e50;
+    font-size: 13px;
+    cursor: pointer;
+}
+.btn:hover { background: #f4f7fb; text-decoration: none; }
+.btn.primary { background: #1a6ee0; border-color: #1a6ee0; color: #fff; }
+.btn.primary:hover { background: #1560c6; }
+.btn.danger { color: #b13636; border-color: #f0c9c9; }
+
+.form-row { margin-bottom: 14px; }
+.form-row label { display: block; font-size: 13px; color: #4a5260; margin-bottom: 5px; }
+.form-row input, .form-row select, .form-row textarea {
+    width: 100%;
+    max-width: 520px;
+    padding: 8px 10px;
+    border: 1px solid #d6dce5;
+    border-radius: 4px;
+    font-size: 14px;
+    font-family: inherit;
+}
+.form-row textarea { height: 90px; resize: vertical; }
+.hint { color: #79808c; font-size: 12px; margin-left: 6px; }
+
+.stat { display: flex; gap: 18px; flex-wrap: wrap; }
+.stat .item {
+    flex: 1 1 180px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(16, 24, 40, .08);
+    padding: 18px 20px;
+}
+.stat .item .n { font-size: 26px; font-weight: bold; color: #1f2d3d; }
+.stat .item .t { color: #79808c; font-size: 13px; margin-top: 4px; }
+
+.login-box {
+    width: 380px;
+    margin: 110px auto;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 6px 24px rgba(16, 24, 40, .12);
+    padding: 30px 32px;
+}
+.login-box h1 { font-size: 20px; margin: 0 0 4px; }
+.login-box .sub { color: #79808c; font-size: 13px; margin-bottom: 20px; }
+.login-box .err { color: #b13636; font-size: 13px; margin-bottom: 12px; }
+.login-box button {
+    width: 100%;
+    padding: 10px;
+    background: #1a6ee0;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-size: 15px;
+    cursor: pointer;
+}
+.login-box button:hover { background: #1560c6; }
+.login-box .tip { color: #98a1ad; font-size: 12px; margin-top: 14px; text-align: center; }
